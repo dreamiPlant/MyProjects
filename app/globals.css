@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --hotBlue: #2500FF;
+  --white: #ededed;
+
+  --mouse-cursor: 
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='50' viewBox='0 0 160 256' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M48 176H32V192H48V176Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M80 176H64V208H80V176Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M96 208H80V240H96V208Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M64 160H48V176H64V160Z' fill='%232500FF'/%3E%3Cpath d='M32 176H48V192H32V176Z' fill='%236AA0FF'/%3E%3Cpath d='M48 160H64V176H48V160Z' fill='%236AA0FF'/%3E%3Cpath d='M64 176H80V208H64V176Z' fill='%236AA0FF'/%3E%3Cpath d='M80 208H96V240H80V208Z' fill='%236AA0FF'/%3E%3Cpath d='M32 176H48V160H64V176H80V208H96V240H112H128H144V208H128V176H112V160H128H144H160V128H144V112H128V96H112V80H96V64H80V48H64V32H48V16H32V0H16V16V192H32V176Z' fill='%232500FF'/%3E%3Cpath d='M16 192V16H0V208H16H32V192H16Z' fill='%236AA0FF'/%3E%3Cpath d='M112 240H96V256H112H128V240H112Z' fill='%236AA0FF'/%3E%3C/svg%3E")
+  10 10, Pointer;
+  --mouse-pointer: 
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='50' viewBox='0 0 192 208' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M80 192V176H64V192H80ZM64 96H80V16H64V96Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M112 96V64H128V96H112Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M144 96V64H160V96H144Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M64 176V144H48V176H64Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M48 144V128H32V144H48Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M32 128V112H16V128H32Z' fill='%232500FF'/%3E%3Cpath d='M0 80H16V112H0V80Z' fill='%236AA0FF'/%3E%3Cpath d='M48 144H64V176H48V144Z' fill='%236AA0FF'/%3E%3Cpath d='M32 128H48V144H32V128Z' fill='%236AA0FF'/%3E%3Cpath d='M64 16H80V96H64V16Z' fill='%236AA0FF'/%3E%3Cpath d='M112 64H128V96H112V64Z' fill='%236AA0FF'/%3E%3Cpath d='M144 64H160V96H144V64Z' fill='%236AA0FF'/%3E%3Cpath d='M16 112H32V128H16V112Z' fill='%236AA0FF'/%3E%3Cpath d='M64 176H80V192H64V176Z' fill='%236AA0FF'/%3E%3Cpath d='M96 0H80V16V96H64H48V80H32H16V112H32V128H48V144H64V176H80V192H96H112H128H144H160H176V176H192V80H176V64H160V96H144V64H128V96H112V64V16H96V0Z' fill='%232500FF'/%3E%3Cpath d='M96 192H80V208H96H112H128H144H160V192H144H128H112H96Z' fill='%236AA0FF'/%3E%3C/svg%3E")
+  30 10, Pointer;
+}
+
+
+@layer utilities {
+  .retro-cursor {
+    cursor: var(--mouse-cursor);
+  }
+
+  .retro-pointer{
+    cursor: var(--mouse-pointer)
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-white: var(--white);
+  
+  --color-hotBlue: var(--hotBlue);
+
+  --font-argent-pixel: "argent-pixel-cf", sans-serif;
+  --font-pixel: var(--font-argent-pixel);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+ 
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: var(--mouse-cursor);
+}
