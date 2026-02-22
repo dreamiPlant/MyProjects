@@ -5,11 +5,12 @@ import BackgroundCanvas from "@/components/backgroundCanvas";
 
 export default function Home() {
 
+  const skills = ["Figma Prototyping", "UX/UI", "Component based development", "Java", "JavaScript", "HTML/CSS", "TailwindCss", "Vue.js", "Astro"," Solid.js","React.js", "Flutter", "Interaction design", "Next.js", "Pjs.5", "LinearAlgebra", "Creative Coding", "Processing"]
+
   return (
     <div className="relative flex flex-col justify-center font-sans bg-white dark:bg-black">
       
-      
-      <main className="z-10 flex w-full min-h-screen flex-col items-center  gap-6 s:justify-between py-32 px-16 s:items-start">
+      <main className="relative z-10 flex w-full min-h-screen flex-col items-center  gap-6 s:justify-between py-32 px-16 s:items-start">
         
         
         <div className=" flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
@@ -30,6 +31,15 @@ export default function Home() {
           >
             /Design
           </a>
+
+        </div>
+
+        <div title="banner" className="flex flex-row gap-4 absolute bottom-4">
+          {skills.map((skill, index) => 
+           <p key={index} className="border border-hotBlue flex h-8 w-fit items-center justify-center gap-2 px-2 text-nowrap text-hotBlue transition-colors hover:text-white hover:bg-hotBlue">
+            {skill}
+            </p>
+          )}
 
         </div>
       </main>
@@ -110,14 +120,14 @@ Vue.js is used to build a component based architecture with sensible child paren
 
         projectTitle="Dreaming Plants is an interactive website experience to relax or study along to. "
         tdlr="The website shows a room in a hand drawn design, several items here either display random passive animation to create a live atmosphere or allow for minimal interaction. Such as the computer which enables the user to deploy a pomodoro timer for focused studying. The lighting in the room and outside the window changes based on solar data of the user's location to create immersion."
-        imageGallery={["/Projekte/Web/DreamingPlants/Videos/Plattenspieler.mp4", "/Projekte/Web/DreamingPlants/Videos/Timer.mp4"]}
+        imageGallery={[]}
         infoCards={[{
           src: "/Projekte/Web/DreamingPlants/Videos/Sunset-Sunrise.mp4",
           video: true,
           text: "Using the suncalc library and the user's geolocation the light situation of the user can be calculated. The Website uses 5 distinct light circles from midnight to midday, creating a smooth transition through sunset and sunrise. "
         },
         {
-          src: "/Projekte/Web/DreamingPlants/Videos/Sunset-Sunrise.mp4",
+          src: "/Projekte/Web/DreamingPlants/Videos/Plattenspieler.mp4",
           video: true,
           text: "The animations were created with Adobe Animate, rendering as HTML5 objects. Applying CreateJS for dynamic responses, random delays for passive movements and mouseOver events for actives allowed the page to react to user interaction as well as to showcase passive natural animations."
         }
@@ -158,9 +168,18 @@ Vue.js is used to build a component based architecture with sensible child paren
         tdlr="Linear algebra is used to procedurally generate these little salamanders and let them wander around on scream. They search and collect berries while trying to avoid other salamanders and leaves. Pixel graphics are added via a ray tracing algorithm."
         imageGallery={[]}
         infoCards={[{
-          src: "/Projekte/UX/OC/Prototyp.png",
-          video: false,
-          text: "An app prototype was design using Figma to show how the personality types can be accesses by the consumer."
+          src: "/Projekte/Coding/Salamander/Body.mp4",
+          video: true,
+          text: "A chain of segments is created using distance restraints and linear algebra. The shape of the body is defined by the radius size of the individual segments. "
+        },
+        {
+          src: "/Projekte/Coding/Salamander/Fish.mp4",
+          video: true,
+          text: "With basic flocking algorithms, a notion of liveliness can be added to create a simple example of fish swimming in a pond. "
+        },{
+          src: "/Projekte/Coding/Salamander/SBody.mp4",
+          video: true,
+          text: "Legs are added to the body using a type of inverse kinematics (FABRIC). "
         }]}
       />
 
@@ -209,9 +228,9 @@ Vue.js is used to build a component based architecture with sensible child paren
 
       </section>
 
-      <div className="absolute z-0 left-100 top-0">
+      {/* <div className="absolute z-0 top-0">
           <BackgroundCanvas/>
-      </div>
+      </div> */}
 
     </div>
   );
