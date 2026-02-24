@@ -32,7 +32,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
 
   return (
     <section title="project section" className="flex flex-col font-sans bg-white dark:bg-black min-h-4xl">
-      <div className="flex w-full min-h-screen flex-col s:justify-between py-4 px-16 s:items-start gap-4 lg:gap-16 lg:flex-row">
+      <div className="flex w-full min-h-screen flex-col s:justify-between py-4 px-16 s:items-start gap-4 lg:gap-16 lg:flex-row xl:justify-center">
         <div className={`transition-[width] duration-800 flex ease-in-out ${isExpanded ? `lg:w-md w-full` : `w-full lg:w-4xl`}
           flex flex-col items-start justify-start gap-4 text-center sm:items-start sm:text-left md:@container`}>
           <div className={`w-full text-right transition-[all] duration-800  ease-in-out  md:@xl:translate-y-8 md:@xl:translate-x-10 translate-y-7 translate-x-8 md:@container`}>
@@ -59,7 +59,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
           </div>
         </div>
 
-        <div className='flex flex-col lg:my-20 gap-2 lg:w-3xl w-full'>
+        <div className='flex flex-col gap-2 lg:my-20 lg:w-3xl w-full xl:justify-start'>
           <h3 className='text-xl'>
             {projectTitle}
           </h3>

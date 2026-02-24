@@ -86,7 +86,7 @@ export default function Home() {
         videoSrc: "/Projekte/Coding/Salamander/Salamander.mp4",
         sound: false,
         tags: ["Coding", "Pjs.5", "JavaScript", "LinearAlgebra", "Creative Coding", "Processing"],
-        projectTitle: "Small game around procedurally generated Salamanders",
+        projectTitle: "Small game with procedurally generated Salamanders",
         tdlr: "Linear algebra is used to procedurally generate these little salamanders and let them wander around on scream. They search and collect berries while trying to avoid other salamanders and leaves. Pixel graphics are added via a ray tracing algorithm.",
         imageGallery: [],
         infoCards: [{
@@ -114,7 +114,7 @@ export default function Home() {
         projectTitle: "Group Camping with individual focus on Illustration, Consumer research and Prototyping",
 
         tdlr: "Ocean Guard is a fictional campaign meant to motivate people to consume less fish. The focus was on researching how people can be motivated to reduce their consumption, and then apply this knowledge to create a multimedia campaign.",
-        imageGallery: ["/Projekte/UX/OC/Prototyp.png", "/Projekte/UX/OC/Prototyp.png"],
+        imageGallery: ["/Projekte/UX/OC/App 2.jpg"],
         infoCards: [{
           src: "/Projekte/UX/OC/Types.png",
           video: false,
@@ -126,7 +126,7 @@ export default function Home() {
           text: "An app prototype was design using Figma to show how the personality types can be accesses by the consumer."
         },
         {
-          src: "/Projekte/UX/OC/CharakterIllus.png",
+          src: "/Projekte/UX/OC/App.jpg",
           video: false,
           text: "Illustrations were created for the individual personality types to create a Mascot effect as well as a unique brand personality. "
         }
@@ -151,10 +151,10 @@ export default function Home() {
   ]
 
   return (
-    <div className="relative flex flex-col justify-center font-sans bg-white dark:bg-black">
-      <main className="relative z-10 flex w-full min-h-screen flex-col items-center  gap-6 s:justify-between py-32 px-16 s:items-start">
+    <main className="relative flex flex-col justify-center font-sans bg-white dark:bg-black xl:px-20">
+      <div className="relative z-10 flex w-full min-h-screen flex-col items-center lg:justify-center gap-6 py-32 px-16">
         <div className=" flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className={`${estrella.className} max-w-full text-9xl font-semibold text-hotBlue dark:text-hotBlue`}>
+          <h1 className={`${estrella.className} max-w-full lg:text-[13rem] text-9xl font-semibold text-hotBlue dark:text-hotBlue`}>
             Digital Design
           </h1>
         </div>
@@ -176,15 +176,15 @@ export default function Home() {
         <div title="banner" className="absolute bottom-4">
           <Banner skills={skills}></Banner>
         </div>
-      </main>
+      </div>
 
       <section title="works">
-        <div id="Dev" title="my work overview" className="flex w-full flex-col items-start gap-6 s:justify-between py-4 px-16 bg-white dark:bg-black s:items-start">
+        <div id="Dev" title="my work overview" className="flex w-screen flex-col items-start gap-6 s:justify-between py-4 px-16 bg-white dark:bg-black s:items-start">
           <h1 className={`${estrella.className} max-w-full text-9xl font-semibold text-hotBlue dark:text-hotBlue`}>
             my Work
           </h1>
 
-          <div className=" flex w-md flex-wrap gap-4">
+          <div className=" flex flex-wrap gap-4">
             <a className="retro-pointer border border-hotBlue flex h-8 w-full items-center justify-center gap-2 px-2 text-hotBlue transition-colors hover:text-white hover:bg-hotBlue md:w-fit"
               href="#Coding">
               Coding
@@ -224,29 +224,13 @@ export default function Home() {
         )}
 
 
-        <div id="App"></div>
-
-
-        <div id="Coding"></div>
-
-
-
-        {/* Anyway */}
-
-        {/* UX/UI */}
-
-        <div id="Brand"></div>
-
-
-        <div id="3D"></div>
-
 
       </section>
 
       {/* <div className="absolute z-0 top-0">
           <BackgroundCanvas/>
-      </div> */}
+      </div>  */}
 
-    </div>
+    </main>
   );
 }
