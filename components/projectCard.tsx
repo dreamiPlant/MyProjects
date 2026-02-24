@@ -29,9 +29,22 @@ interface ProjectCardProps {
 export default function ProjectCard({ title, videoSrc, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery }: ProjectCardProps) {
 
   const [isExpanded, setIsExpanded] = useState(false);
+  const [imageFull, setImageFull] = useState ("");
+
+  const handleImageClick = (imgSrc : string) => {
+    setImageFull(imgSrc)
+  }
 
   return (
-    <section title="project section" className="flex flex-col font-sans bg-white dark:bg-black min-h-4xl">
+    <section title="project section" className="flex flex-col font-sans bg-white dark:bg-black min-h-4xl relative">
+      {imageFull && (
+        <div className='fixed top-0 w-full h-screen flex align-center z-20 justify-center items-center'>
+        <div onClick={() => setImageFull("")} className='aspect-[7/5] border-3 border-hotBlue relative h-[90%] retro-pointer '>
+          <Image src={imageFull} alt="" fill className="object-cover"></Image>
+        </div>
+        </div>
+      )} 
+
       <div className="flex w-full min-h-screen flex-col s:justify-between py-4 px-16 s:items-start gap-4 lg:gap-16 lg:flex-row xl:justify-center">
         <div className={`transition-[width] duration-800 flex ease-in-out ${isExpanded ? `lg:w-md w-full` : `w-full lg:w-4xl`}
           flex flex-col items-start justify-start gap-4 text-center sm:items-start sm:text-left md:@container`}>
@@ -58,6 +71,8 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
 
           </div>
         </div>
+
+        
 
         <div className='flex flex-col gap-2 lg:my-20 lg:w-3xl w-full xl:justify-start'>
           <h3 className='text-xl'>
@@ -90,6 +105,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
             <DescriptionCard
               infoCards={infoCards}
               images={imageGallery}
+              onImageClick={handleImageClick}
 
             ></DescriptionCard>
 

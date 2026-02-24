@@ -6,7 +6,7 @@ import Banner from "@/components/banner";
 
 export default function Home() {
 
-  const skills = ["Figma Prototyping", "UX/UI", "Component based development", "Java", "JavaScript", "HTML/CSS", "TailwindCss", "Vue.js", "Astro", " Solid.js", "React.js", "Flutter", "Interaction design", "Next.js", "Pjs.5", "LinearAlgebra", "Creative Coding", "Processing"]
+  const skills = ["Figma Prototyping", "UX/UI", "Component based development", "Java", "JavaScript", "HTML/CSS", "TailwindCss", "Vue.js", "Astro", " Solid.js", "React.js", "Flutter", "Interaction design", "Next.js", "Pjs.5", "Motion design", "Creative Coding", "Processing"]
 
   const myProjects = [
     {
@@ -16,14 +16,14 @@ export default function Home() {
         tags: ["Web Design", "Vue.js", "Node.js", "Frontend design", "Component based development", "API Integration"],
         projectTitle: "University search Web Project to utilities Vue.js and train API integration",
         tdlr: "The Studiensuche API from the BUND is used to map information of all German Universities and courses to allow for a comprehensive search tool. The Prototype was built with Figma, allowing for a fast tracked frontend design. Universities can be liked, a status which is temporarily saved on the server. Vue.js is used to build a component based architecture with sensible child parent communication.",
-        imageGallery: [],
+        imageGallery: ["/Projekte/Web/FYU/Favorites.webp"],
         infoCards: [{
-          src: "/Projekte/Web/FYU/Filter.jpg",
+          src: "/Projekte/Web/FYU/Filter.webp",
           video: false,
           text: "Filters were used to on the mapped out information from the API."
         },
         {
-          src: "/Projekte/Web/FYU/Cards.jpg",
+          src: "/Projekte/Web/FYU/Cards.webp",
           video: false,
           text: "A fluid design was implemented to allow for great usability on all devices."
         },
@@ -35,7 +35,7 @@ export default function Home() {
       {
         title: "Interactive Lofi Apartment",
         videoSrc: "/Projekte/Web/DreamingPlants/Videos/DreamingPlantsTrailer.mp4",
-        tags: ["Web Design", "JavaScript", "Web Animation", "Geolocation Data use", "Create Js"],
+        tags: ["Web Design", "JavaScript", "Web Animation", "Geolocation Data use", "Create Js", "Motion design"],
         projectTitle: "Dreaming Plants is an interactive website experience to relax or study along to.",
         tdlr: "The website shows a room in a hand drawn design, several items here either display random passive animation to create a live atmosphere or allow for minimal interaction. Such as the computer which enables the user to deploy a pomodoro timer for focused studying. The lighting in the room and outside the window changes based on solar data of the user's location to create immersion.",
         imageGallery: [],
@@ -110,29 +110,65 @@ export default function Home() {
       {
         title: "Cross Media Campaign",
         videoSrc: "/Projekte/UX/OC/OC_Trailer.mp4",
-        tags: ["Web Design", "JavaScript", "Web Animation", "Geolocation Data use", "Create Js"],
-        projectTitle: "Group Camping with individual focus on Illustration, Consumer research and Prototyping",
+        tags: ["Web Design", "JavaScript", "Web Animation", "Geolocation Data use", "Create Js", "Motion design"],
+        projectTitle: "Group Project with individual focus on Illustration, Consumer research and Prototyping",
 
         tdlr: "Ocean Guard is a fictional campaign meant to motivate people to consume less fish. The focus was on researching how people can be motivated to reduce their consumption, and then apply this knowledge to create a multimedia campaign.",
-        imageGallery: ["/Projekte/UX/OC/App 2.jpg"],
+        imageGallery: ["/Projekte/UX/OC/App2.webp"],
         infoCards: [{
-          src: "/Projekte/UX/OC/Types.png",
+          src: "/Projekte/UX/OC/Types.webp",
           video: false,
           text: "Personality groups were created to add a feeling of belonging as well as recommend steps which are  crafted for the respective group. Challenges are recommended which correspond to the user's current position regarding fish eating. This was based on extensive user research."
         },
         {
-          src: "/Projekte/UX/OC/Prototyp.png",
+          src: "/Projekte/UX/OC/Prototyp.webp",
           video: false,
           text: "An app prototype was design using Figma to show how the personality types can be accesses by the consumer."
         },
         {
-          src: "/Projekte/UX/OC/App.jpg",
+          src: "/Projekte/UX/OC/App.webp",
           video: false,
           text: "Illustrations were created for the individual personality types to create a Mascot effect as well as a unique brand personality. "
         }
         ]
 
       }
+    },
+    { id: "Brand", project: 
+      { title: "Youth Center Webdesign",
+        videoSrc: "/Projekte/Web/Anyway/Trailer_Anyway.mp4",
+        tags: ["Bricks" , "Web design" , "Figma prototyping" ,  "Mobile first" , "Responsive design" , "php" , "WordPress" , "NGO Webdesign" , "Motion design" ],
+        projectTitle: "Design and development of a website for the anyway youth center after a rebranding.",
+
+        tdlr: "Working together with the anyway e.v. their website was redesigned and later developed using WordPress and Bricks. The environment was chosen based on the wished of the anyway team to allow content management on a familiar platform. The challenge of the design was to apply the new branding guidelines to old information pages and to develop a new homepage and calendar page.", 
+        imageGallery: ["/Projekte/Web/Anyway/Startpage.jpg","/Projekte/Web/Anyway/Spenden.jpg","/Projekte/Web/Anyway/Timeline.jpg","/Projekte/Web/Anyway/Tin.jpg"],
+        infoCards: [
+        {
+          src: "/Projekte/Web/Anyway/Sinus.jpg",
+          video: false,
+          text: "The old website was analysed and restructured into a more accessible and coherent setup, which was translated into a nested navigation bar. Conflicting user groups, such as sponsors for the organisation as well as the youths who partake in anyway’s activities, had to be analysed to create a design which works for everyone. "
+        },
+        {
+          src: "/Projekte/Web/Anyway/Spaces.jpg",
+          video: false,
+          text:"A big focus was on the promotion of the different acitivy groups anyway offers as well as the repecitve events by those groups. "
+        },
+        {
+          src: "/Projekte/Web/Anyway/Kalender.jpg",
+          video: false,
+          text:"Events are displayed with color coding for the respective activities and a focus on images as well as the weekday when the event takes place. "
+        },
+        {
+          src: "/Projekte/Web/Anyway/Activities.jpg",
+          video: false,
+          text:"Countdowns are used to create a sense of time in the users and allow for better planing. They also create a sense of urgency for upcoming events.   "
+        },
+        {
+          src: "/Projekte/Web/Anyway/Wir.jpg",
+          video: false,
+          text:"It was also important to highlight calls to action such as dontation options or engagement with information / coursese. "
+        }
+        ]}
     },
     {
       id: "3D", project:
@@ -143,7 +179,7 @@ export default function Home() {
 
         projectTitle: "KYARA is a Blender 3D model based on dystopian concept design",
         tdlr: "This is an exploration of Blender as a 3D modelling platform. The Model was created based on a unique concept art for this project. Blender was used to sculpt the model, creating a minimal topography. Adobe Substance painter was used to color the model. Different Scenes were created in Blender with unique camera movement, lighting, and background sets. Finally, a cinematic trailer was created with After Effects.",
-        imageGallery: [],
+        imageGallery: ["/Projekte/3D/Konzeptart.webp","/Projekte/3D/KonzeptMaske.webp","/Projekte/3D/Maske.webp"],
         infoCards: []
 
       }
@@ -161,7 +197,7 @@ export default function Home() {
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
           <a
             className="retro-pointer flex h-12 w-full items-center justify-center gap-2 rounded-full px-5 text-hotBlue transition-colors hover:text-foreground dark:hover:text-foreground md:w-[158px]"
-            href="#coding"
+            href="#Web"
           >
             /Development
           </a>

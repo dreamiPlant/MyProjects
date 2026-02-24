@@ -11,9 +11,10 @@ interface DescriptionCardImageProps {
     video?: boolean,
     text: string,
   }
+  onImageClick:() => void;
 }
 
-function DescriptionCardImageLeft({ imgObj : {src, video = false, text}}: DescriptionCardImageProps) {
+function DescriptionCardImageLeft({ imgObj : {src, video = false, text}, onImageClick}: DescriptionCardImageProps) {
   return (
     <div className='flex lg:flex-row flex-col-reverse gap-4'>
         {video ? 
@@ -21,7 +22,7 @@ function DescriptionCardImageLeft({ imgObj : {src, video = false, text}}: Descri
         <VideoPlayer videoSrc={src} sound={false}></VideoPlayer>
         </div>
         : 
-        <div className={`w-full lg:w-md relative border-3 border-hotBlue aspect-[7/5]`} >
+        <div onClick={()=> onImageClick()} className={`retro-pointer w-full lg:w-md relative border-3 border-hotBlue aspect-[7/5] hover:border-4`} >
         <Image src={src} alt="" fill style={{ objectFit: 'cover' }}></Image>
         </div>
         }
@@ -31,7 +32,7 @@ function DescriptionCardImageLeft({ imgObj : {src, video = false, text}}: Descri
   )
 }
 
-function DescriptionCardImageRight({ imgObj : {src, video = false, text }}: DescriptionCardImageProps) {
+function DescriptionCardImageRight({ imgObj : {src, video = false, text }, onImageClick}: DescriptionCardImageProps) {
   return (
     <div className='flex lg:flex-row flex-col h-md gap-4'>
       <p  className='w-full lg:w-xl'>{text}</p>
@@ -40,7 +41,7 @@ function DescriptionCardImageRight({ imgObj : {src, video = false, text }}: Desc
         <VideoPlayer videoSrc={src} sound={false}></VideoPlayer>
         </div>
         : 
-        <div className={`w-full lg:w-md relative border-3 border-hotBlue aspect-[7/5]`} >
+        <div onClick={()=> onImageClick()} className={`retro-pointer w-full lg:w-md relative border-3 border-hotBlue aspect-[7/5] hover:border-4`} >
         <Image src={src} alt="" fill style={{ objectFit: 'cover' }}></Image>
         </div>
         }
@@ -49,6 +50,7 @@ function DescriptionCardImageRight({ imgObj : {src, video = false, text }}: Desc
 }
 
 interface DescriptionCardProps {
+
   infoCards: {
     src: string,
     video: boolean,
@@ -56,22 +58,26 @@ interface DescriptionCardProps {
   }[]
   ,
   images: string[]
+  onImageClick:(image:string) => void;
 }
 
-export default function DescriptionCard({ infoCards, images }: DescriptionCardProps) {
+export default function DescriptionCard({ infoCards, images, onImageClick}: DescriptionCardProps) {
+  
+
   return (
-    <div className='flex flex-col gap-4'>
-      {infoCards.map((inforCard, index) =>
+    <div className='flex flex-col gap-4' >
+      
+      {infoCards.map((infoCard, index) =>
         index % 2 === 0 ? (
-          <DescriptionCardImageLeft key={index} imgObj={inforCard}></DescriptionCardImageLeft>
+          <DescriptionCardImageLeft key={index} imgObj={infoCard} onImageClick={()=> onImageClick(infoCard.src)}></DescriptionCardImageLeft>
         ) : (
-          <DescriptionCardImageRight key={index} imgObj={inforCard}></DescriptionCardImageRight>
+          <DescriptionCardImageRight key={index} imgObj={infoCard}  onImageClick={()=> onImageClick(infoCard.src)}></DescriptionCardImageRight>
         )
       )}
 
       <div className='flex flex-row w-full gap-4 align-center justify-center flex-wrap'>
         {images.map((image, index) => (
-          <div key={index} className={`w-full lg:w-xs relative border-3 border-hotBlue aspect-[7/5]`} >
+          <div key={index} onClick={()=> onImageClick(image)} className={`retro-pointer w-full lg:w-xs relative border-3 hover:border-4 border-hotBlue aspect-[7/5]`} >
               <Image src={image} alt="" fill style={{ objectFit: 'cover' }}></Image>
           </div>
         ))}
