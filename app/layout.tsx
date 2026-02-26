@@ -5,7 +5,7 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: "project-playground",
+  title: "Alexander-K-Portfolio",
   description: "a page showcasing some of my works",
 };
 
