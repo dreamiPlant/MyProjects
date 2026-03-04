@@ -1,0 +1,43 @@
+ {
+      id: "Brand", project:
+      {
+        title: "Cross Media Campaign",
+        videoSrc: "/Projekte/UX/OC/OC_Trailer.mp4",
+        tags: ["Web Design", "JavaScript", "Web Animation", "Geolocation Data use", "Create Js", "Motion design"],
+        projectTitle: "Group Project with individual focus on Illustration, Consumer research and Prototyping",
+
+        tdlr: ["Ocean Guard is a fictional campaign meant to motivate people to consume less fish. The focus was on researching how people can be motivated to reduce their consumption, and then apply this knowledge to create a multimedia campaign.",
+        ], imageGallery: ["/Projekte/UX/OC/App2.webp"],
+        infoCards: [{
+          src: "/Projekte/UX/OC/Types.webp",
+          video: false,
+          text: "Personality groups were created to add a feeling of belonging as well as recommend steps which are  crafted for the respective group. Challenges are recommended which correspond to the user's current position regarding fish eating. This was based on extensive user research."
+        },
+        {
+          src: "/Projekte/UX/OC/Prototyp.webp",
+          video: false,
+          text: "An app prototype was design using Figma to show how the personality types can be accesses by the consumer."
+        },
+        {
+          src: "/Projekte/UX/OC/App.webp",
+          video: false,
+          text: "Illustrations were created for the individual personality types to create a Mascot effect as well as a unique brand personality. "
+        }
+        ]
+
+      }
+    },
+    {
+      id: "3D", project:
+      {
+        title: "3D Modelling",
+        videoSrc: "/Projekte/3D/Kyra_Trailer.mp4",
+        tags: ["3D Design", "Blender", "After Effects", "Motion Design"],
+
+        projectTitle: "KYARA is a Blender 3D model based on dystopian concept design",
+        tdlr: ["This is an exploration of Blender as a 3D modelling platform. The Model was created based on a unique concept art for this project. Blender was used to sculpt the model, creating a minimal topography. Adobe Substance painter was used to color the model. Different Scenes were created in Blender with unique camera movement, lighting, and background sets. Finally, a cinematic trailer was created with After Effects.",
+        ], imageGallery: ["/Projekte/3D/Konzeptart.webp", "/Projekte/3D/KonzeptMaske.webp", "/Projekte/3D/Maske.webp"],
+        infoCards: []
+
+      }
+    }
