@@ -14,7 +14,7 @@ interface ProjectCardProps {
   sound?: boolean,
   tags: string[],
   projectTitle: string,
-  tdlr: string
+  tdlr: string []
 
   infoCards: {
     src: string,
@@ -78,9 +78,17 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
           <h3 className='text-xl'>
             {projectTitle}
           </h3>
-          <p className='md:w-x w-full'>
-            {tdlr}
-          </p>
+          
+
+          {tdlr.map((text, index) => (
+            <p key={index} className='md:w-x w-full'
+              >
+              {text}
+              <br></br>
+            </p>
+          ))}
+            
+          
           
           {infoCards.length === 0 ? imageGallery.length === 0 
             ? null
