@@ -48,7 +48,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
       <div className="flex w-full min-h-screen flex-col s:justify-between py-4 px-16 s:items-start gap-4 lg:gap-16 lg:flex-row xl:justify-center">
         <div className={`transition-[width] duration-800 flex ease-in-out ${isExpanded ? `lg:w-md w-full` : `w-full lg:w-4xl`}
           flex flex-col items-start justify-start gap-4 text-center sm:items-start sm:text-left md:@container`}>
-          <div className={`w-full text-right transition-[all] duration-800  ease-in-out  md:@xl:translate-y-8 md:@xl:translate-x-10 translate-y-7 translate-x-8 md:@container`}>
+          <div className={`z-20 w-full text-right transition-[all] duration-800  ease-in-out  md:@xl:translate-y-8 md:@xl:translate-x-10 translate-y-7 translate-x-8 md:@container`}>
             <h2 className={`md:text-3xl text-5xl transition-[all] duration-800  ease-in-out  font-pixel font-semibold text-hotBlue dark:text-hotBlue md:@md:text-7xl`}>
               {title}
             </h2>
