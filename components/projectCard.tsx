@@ -38,7 +38,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
   return (
     <section title="project section" className="flex flex-col font-sans bg-white dark:bg-black min-h-4xl relative">
       {imageFull && (
-        <div className='fixed top-0 w-full h-screen flex align-center z-20 justify-center items-center'>
+        <div className='fixed top-0 w-full h-screen flex align-center z-50 justify-center items-center'>
         <div onClick={() => setImageFull("")} className='aspect-[7/5] border-3 border-hotBlue relative h-[90%] retro-pointer '>
           <Image src={imageFull} alt="" fill className="object-cover"></Image>
         </div>

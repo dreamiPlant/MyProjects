@@ -9,8 +9,9 @@ export default function Footer () {
 
             <a href="mailto:alexander-r-keil@web.de"> Portfolio: Alexander Keil </a>
             </div> 
+           
 
-            <p>Built with Next.js, React and TailwindCSS</p>
+            <a href="https://github.com/dreamiPlant/MyProjects">Built with Next.js, React and TailwindCSS</a>
             <a href="impressum"> impressum </a>
         </footer>
     )

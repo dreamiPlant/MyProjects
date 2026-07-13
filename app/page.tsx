@@ -14,7 +14,7 @@ export default function Home() {
       id: "WebDevelopment", project: {
         title: "Find-Your-University",
         videoSrc: "Projekte/Web/FYU/FYU.mp4",
-        tags: ["Web Development", "Frontend Development", "Vue.js", "Node.js", "Responsive UI", "Component based development", "REST API Integration"],
+        tags: ["Web Development", "Frontend Development", "Vue.js", "Node.js", "Responsive UI", "Component based development", "REST API Integration", "Motion Design"],
         projectTitle: "University Search Web Application",
         tdlr: ["Working in a small team, I was primarily responsible for frontend architecture and API integration. The application consumes and processes external API data to enable dynamic filtering and exploration of study programs.",
           "The user interface was first prototyped in Figma and then implemented using Vue.js with a modular, component-based architecture. Parent–child communication and application state were structured to maintain a scalable and maintainable frontend architecture."
@@ -43,7 +43,7 @@ export default function Home() {
       {
         title: "Web2 Music Application",
         videoSrc: "/Projekte/Web/Cloud/CloudProgramming.mp4",
-        tags: ["Web Development", "TailwindCSS", "Solid.js", "Astro", "SQLite", "Component based development", "Data architecture"],
+        tags: ["Web Development", "TailwindCSS", "Solid.js", "Astro", "SQLite", "Fluid design", "Component based development", "Data architecture"],
 
         projectTitle: "Full-Stack Web Application with Hybrid Rendering",
         tdlr: ["This project explored full-stack web application architecture using Astro as the core framework, combining server-side rendering with client-side interactivity through Solid.js.",
@@ -97,7 +97,7 @@ export default function Home() {
       {
         title: "Interactive Lofi Apartment",
         videoSrc: "/Projekte/Web/DreamingPlants/Videos/DreamingPlantsTrailer.mp4",
-        tags: ["Web Design", "JavaScript", "CreateJS", "SunCalc", "Adobe Animate", "HTML5 Canvas"],
+        tags: ["Web Design", "JavaScript", "CreateJS", "SunCalc", "Adobe Animate", "HTML5 Canvas", "Motion Design"],
         projectTitle: "Interactive Web Experience with Dynamic Animations",
         tdlr: ["Dreaming Plants is an interactive web experience designed as a relaxing second-screen environment for studying or unwinding. The application presents a hand-drawn apartment scene where animated elements create a calm, living atmosphere and allow for small user interactions.",
           "The environment combines passive ambient animations with interactive elements. Objects within the room react to user input, such as a computer that launches a built-in Pomodoro timer for focused study sessions. Randomized animation delays and event-driven interactions help simulate a natural, dynamic environment.",
@@ -157,7 +157,7 @@ export default function Home() {
       {
         title: "Website Redesign",
         videoSrc: "/Projekte/Web/Anyway/Trailer_Anyway.mp4",
-        tags: ["Web Design", "UX Research", "Information Architecture", "Figma", "WordPress", "Bricks", "Responsive Design"],
+        tags: ["Web Design", "UX Research", "Information Architecture", "Figma", "WordPress", "php", "Bricks", "Responsive Design", "Motion Design"],
         projectTitle: "NGO Website Design and Development",
 
         tdlr: ["This project involved the redesign and development of the website for the youth center anyway e.V. following a new branding initiative. The goal was to translate the updated visual identity into a modern and accessible website while restructuring a large amount of existing content.",
@@ -191,7 +191,66 @@ export default function Home() {
           }
         ]
       }
+    }, {
+      id: "Brand", project:
+      {
+        title: "Cross Media Campaign",
+        videoSrc: "/Projekte/UX/OC/OC_Trailer.mp4",
+        tags: ["UX Research", "Design Thinking Process", "Expert Interviews", "Prototyping", "User Analysis", "Cross Media", "Targeted Marketing", "Motion Design"],
+        projectTitle: "Ocean Guard - Cross Media Campaign with focus on illustration, user experience research and prototyping",
+
+        tdlr: ["Ocean Guard is a fictional campaign meant to motivate people to consume less fish. The focus was on researching how people can be motivated to reduce their consumption, and then apply this knowledge to create a multimedia campaign.",
+        ], imageGallery: ["/Projekte/UX/OC/Poster.png","/Projekte/UX/OC/App2.webp", "/Projekte/UX/OC/App.webp"],
+        infoCards: [{
+          src: "/Projekte/UX/OC/TrendAnalyse.jpg",
+          video: false,
+          text: "Using 8 different Methods we created a deep analyiss of the current state of the problem and possible solutions which helpt us to formulate project leading problem and vision statements"
+        },
+        {
+          src: "/Projekte/UX/OC/Personas_Johanna.jpg",
+          video: false,
+          text: "User research helpt us define out core audience, and therefore create a targeted approch which would make the campain attracive and doable for the target audience."
+        },{
+          src: "/Projekte/UX/OC/Umfrage1.jpg",
+          video: false,
+          text: "An Interview with an Expert at follow food (former follow fish), and a Target audience survery helped us identify why people eat or dont eat fish and how different approaches to increase conscious consumption choices are recived."
+        },{
+          src: "/Projekte/UX/OC/SchwarzValues.jpg",
+          video: false,
+          text: "We created four different characters, based on swarz theory of universal human values, to group our target audience into micro target groups. We designed an online quizz which helped Users to find their Ocean Guard Hero based on their circumstance and life values."
+        },{
+          src: "/Projekte/UX/OC/Challenges.jpg",
+          video: false,
+          text: "24 Unique challenges helped offer each User opportunities to bring change into their consumption habbits."
+        },
+        {
+          src: "/Projekte/UX/OC/Website.jpg",
+          video: false,
+          text: "We created a protoype for an ocean guard app which would allowe users to take the quizz, get in contact with other ocean guards, start and finish challenges and read up on targeted information."
+        },
+        {
+          src: "/Projekte/UX/OC/Styleguide.jpg",
+          video: false,
+          text: "By creating a flexible design system based on an atomic design approach we were able to create a unique brand identiy, representable on every medium."
+        },
+        ]
+
+      }
     },
+    {
+      id: "3D", project:
+      {
+        title: "3D Modelling",
+        videoSrc: "/Projekte/3D/Kyra_Trailer.mp4",
+        tags: ["3D Design", "Blender", "After Effects", "Motion Design"],
+
+        projectTitle: "KYARA is a Blender 3D model based on dystopian concept design",
+        tdlr: ["This is an exploration of Blender as a 3D modelling platform. The Model was created based on a unique concept art for this project. Blender was used to sculpt the model, creating a minimal topography. Adobe Substance painter was used to color the model. Different Scenes were created in Blender with unique camera movement, lighting, and background sets. Finally, a cinematic trailer was created with After Effects.",
+        ], imageGallery: ["/Projekte/3D/Konzeptart.webp", "/Projekte/3D/KonzeptMaske.webp", "/Projekte/3D/Maske.webp"],
+        infoCards: []
+
+      }
+    }
 
   ]
 
