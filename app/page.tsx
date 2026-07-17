@@ -157,33 +157,50 @@ export default function Home() {
       {
         title: "Website Redesign",
         videoSrc: "/Projekte/Web/Anyway/Trailer_Anyway.mp4",
-        tags: ["Web Design", "UX Research", "Information Architecture", "Figma", "WordPress", "php", "Bricks", "Responsive Design", "Motion Design"],
+        tags: ["Web Design", "UI Design", "Figma", "WordPress", "php", "Bricks", "Responsive Design", "Information Architecture", "Motion Design"],
         projectTitle: "NGO Website Design and Development",
 
-        tdlr: ["This project involved the redesign and development of the website for the youth center anyway e.V. following a new branding initiative. The goal was to translate the updated visual identity into a modern and accessible website while restructuring a large amount of existing content.",
-          "Working in collaboration with the organization, the project began with an analysis of the existing website structure. The information architecture was reorganized to improve accessibility and clarity, resulting in a nested navigation system that better supports the site's diverse content.",
-        ], imageGallery: ["/Projekte/Web/Anyway/Startpage.jpg", "/Projekte/Web/Anyway/Spenden.jpg", "/Projekte/Web/Anyway/Timeline.jpg", "/Projekte/Web/Anyway/Tin.jpg"],
+        tdlr: ["This project involved the redesign and development of the website for the youth center anyway e.V. following a new branding initiative. The goal was to translate the updated visual identity into a modern, accessible website while restructuring a large amount of existing content."
+        ], imageGallery: ["/Projekte/Web/Anyway/Startpage.jpg", "/Projekte/Web/Anyway/Spenden.jpg", "/Projekte/Web/Anyway/Tin.jpg"],
         infoCards: [
           {
             src: "/Projekte/Web/Anyway/Sinus.jpg",
             video: false,
-            text: "A key design challenge was balancing the needs of multiple user groups. The website needed to address both young visitors participating in activities and external stakeholders such as sponsors and supporters. The design therefore focuses on clear navigation, strong visual hierarchy, and accessible content presentation."
+            text: "Extensive user and stakeholder analysis helped identify the needs of young participants, sponsors, and government officials."
+          },{
+            src: "/Projekte/Web/Anyway/StartpageFlow.png",
+            video: false,
+            text: "Research into NGO web design and sponsorship acquisition strategies helped define the information architecture and structure of the new homepage."
+          },
+          {
+            src: "/Projekte/Web/Anyway/Grid.png",
+            video: false,
+            text: "An atomic design system helped create a fluid and consistent design that could be seamlessly translated into code."
+          },{
+            src: "/Projekte/Web/Anyway/Startpage.mov",
+            video: false,
+            text: "The homepage"
           },
           {
             src: "/Projekte/Web/Anyway/Spaces.jpg",
             video: false,
-            text: "Particular emphasis was placed on promoting the youth center’s activity groups and their events. Events are displayed using a timeline-based layout with color coding to differentiate activity groups, combined with strong visual elements and clear scheduling information."
+            text: "The youth center's activities each have their own dedicated pages, featuring a responsive color-coding system that highlights different events, activities, and key participant groups."
+          },{
+            src: "/Projekte/Web/Anyway/Spaces.mov",
+            video: false,
+            text: "AnySpaces can be accessed through both the navigation bar and the homepage."
           },
           {
             src: "/Projekte/Web/Anyway/Kalender.jpg",
             video: false,
-            text: "Additional interface elements such as countdowns were introduced to highlight upcoming events and help users plan participation."
+            text: "A calendar was implemented to provide a quick and clear overview of all activities offered by anyway e.V."
           },
           {
-            src: "/Projekte/Web/Anyway/Activities.jpg",
+            src: "/Projekte/Web/Anyway/Kalender.mov",
             video: false,
-            text: "Clear calls-to-action were integrated throughout the site to encourage engagement, including donations, program participation, and community involvement."
+            text: "Additional interface elements such as countdowns were introduced to highlight upcoming events and help users plan participation."
           },
+          
           {
             src: "/Projekte/Web/Anyway/Wir.jpg",
             video: false,
@@ -237,7 +254,7 @@ export default function Home() {
 
       }
     },
-    {
+    /*{
       id: "3D", project:
       {
         title: "3D Modelling",
@@ -250,7 +267,7 @@ export default function Home() {
         infoCards: []
 
       }
-    }
+    }*/
 
   ]
 
