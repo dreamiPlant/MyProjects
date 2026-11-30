@@ -5,6 +5,10 @@
   --foreground: #171717;
   --hotBlue: #2500FF;
   --white: #ededed;
+  --perfectPink: #E67CBF;
+  --sunnyYellow: #F9DA84;
+  --calmPurple: #8E85F4;
+  --springGreen: #6CDA93;
 
   --mouse-cursor: 
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='50' viewBox='0 0 160 256' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M48 176H32V192H48V176Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M80 176H64V208H80V176Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M96 208H80V240H96V208Z' fill='%232500FF'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M64 160H48V176H64V160Z' fill='%232500FF'/%3E%3Cpath d='M32 176H48V192H32V176Z' fill='%236AA0FF'/%3E%3Cpath d='M48 160H64V176H48V160Z' fill='%236AA0FF'/%3E%3Cpath d='M64 176H80V208H64V176Z' fill='%236AA0FF'/%3E%3Cpath d='M80 208H96V240H80V208Z' fill='%236AA0FF'/%3E%3Cpath d='M32 176H48V160H64V176H80V208H96V240H112H128H144V208H128V176H112V160H128H144H160V128H144V112H128V96H112V80H96V64H80V48H64V32H48V16H32V0H16V16V192H32V176Z' fill='%232500FF'/%3E%3Cpath d='M16 192V16H0V208H16H32V192H16Z' fill='%236AA0FF'/%3E%3Cpath d='M112 240H96V256H112H128V240H112Z' fill='%236AA0FF'/%3E%3C/svg%3E")
@@ -32,6 +36,11 @@
   --color-white: var(--white);
   
   --color-hotBlue: var(--hotBlue);
+
+  --color-perfectPink: var(--perfectPink);
+  --color-sunnyYellow: var(--sunnyYellow);
+  --color-calmPurple: var(--calmPurple);
+  --color-springGreen: var(--springGreen);
 
   --font-argent-pixel: "argent-pixel-cf", sans-serif;
   --font-pixel: var(--font-argent-pixel);
