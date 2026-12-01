@@ -300,7 +300,7 @@ export default function Home() {
       </div>
 
       <section title="works">
-        <div id="Dev" title="my work overview" className="flex w-screen flex-col items-start gap-6 s:justify-between py-4 px-16 bg-white dark:bg-black s:items-start">
+        <div id="Dev" title="my work overview" className="flex w-full flex-col items-start gap-6 s:justify-between py-4 px-16 bg-white dark:bg-black s:items-start">
           <h1 className={`${estrella.className} max-w-full text-9xl font-semibold text-hotBlue dark:text-hotBlue`}>
             my Work
           </h1>
