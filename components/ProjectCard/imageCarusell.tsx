@@ -1,7 +1,6 @@
 "use client";
 import { useState } from 'react';
-
-import DynamicImage from "./dynamicImage";
+import Image from "next/image";
 
 
 interface imageProps {
@@ -45,12 +44,9 @@ export default function ImageCarusell({ src, color }: imageProps) {
                             
                         `
             }}>
-            <DynamicImage src={singleSRC}></DynamicImage>
-
-
+            <Image src={singleSRC} alt='' fill className="object-cover"></Image>
+            
           </div>
-
-
 
         )
       })}
