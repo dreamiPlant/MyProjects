@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { inter } from '@/app/ui/fonts'
+import { inter, estrella } from '@/app/ui/fonts'
 import "./globals.css";
 
 
@@ -20,7 +20,7 @@ export default function RootLayout({
         <link rel="stylesheet" href="https://use.typekit.net/yzw4gkf.css" />
       </head>
       <body
-        className={`${inter.className} antialiased`}
+        className={`${inter.className} ${estrella.variable} antialiased`}
       >
         {children}
       </body>
