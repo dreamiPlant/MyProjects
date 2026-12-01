@@ -1,6 +1,6 @@
 export const projectCardVariants = {
     bluePixel: {
-        fontWeight: "font-normal",
+        fontWeight: "font-semibold",
         textColor: "text-hotBlue",
         borderColor: "border-hotBlue",
         bgColor: "bg-hotBlue",
@@ -9,7 +9,7 @@ export const projectCardVariants = {
         paddingX: "px-2",
     },
     visual: {
-        fontWeight: "font-semibold",
+        fontWeight: "font-normal",
         textColor: "text-springGreen",
         borderColor: "border-springGreen",
         bgColor: "bg-springGreen",

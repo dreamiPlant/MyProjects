@@ -4,8 +4,8 @@ import { estrella } from '@/app/ui/fonts'
 import Image from 'next/image'
 import React, { useState } from "react";
 
-import VideoPlayer from '../videoPlayer';
-import DescriptionCard from '../descriptionCard';
+import VideoPlayer from './videoPlayer';
+import DescriptionCard from './descriptionCard';
 import { projectCardVariants, type ProjectCardVariant } from './projectCard.variants';
 
 //Add variables of type
@@ -120,9 +120,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
               infoCards={infoCards}
               images={imageGallery}
               onImageClick={handleImageClick}
-              borderColor={borderColor}
-              rounded={rounded}
-              bgColor={bgColor}
+              styles={{borderColor, rounded, bgColor}}
             ></DescriptionCard>
 
           </div>

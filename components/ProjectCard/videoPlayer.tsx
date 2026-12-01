@@ -1,9 +1,8 @@
 "use client";
 
-import { inView } from 'motion';
 import Image from 'next/image'
 import React, { useState } from "react";
-import { useInView, useOnInView } from "react-intersection-observer";
+import { useInView } from "react-intersection-observer";
 
 interface VideoPlayerProps {
   videoSrc: string

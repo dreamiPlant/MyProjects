@@ -5,7 +5,7 @@ import BackgroundCanvas from "@/components/backgroundCanvas";
 import Banner from "@/components/banner";
 import Footer from "@/components/footer";
 import Heart from "@/components/heart"
-import ImageCarusell from "@/components/imageCarusell"; 
+import ImageCarusell from "@/components/ProjectCard/imageCarusell"; 
 
 
 ///Visual Design Page 
