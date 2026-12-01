@@ -23,8 +23,6 @@ export default function DynamicImage({ src }: DynamicImageProps) {
 
 
   return (
-    <div className={`w-md w-min-xl relative border-3 border-hotBlue aspect-[7/5]`} >
-        <Image src={src} alt="" onLoad={handleImageLoad} fill style={{ objectFit: 'cover' }}></Image>
-    </div>
+    <Image src={src} alt="" onLoad={handleImageLoad} fill style={{ objectFit: 'cover' }}></Image>
   );
 }
