@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { estrella } from '@/app/ui/fonts'
-import ProjectCard from "@/components/projectCard";
+import ProjectCard from "@/components/ProjectCard/projectCard";
 import BackgroundCanvas from "@/components/backgroundCanvas";
 import Banner from "@/components/banner";
 import Footer from "@/components/footer";
@@ -198,7 +198,7 @@ export default function Home() {
       <div className="relative z-10 flex w-full min-h-screen flex-col items-center lg:justify-center gap-6 py-32 px-16">
         <Heart></Heart>
         <div className=" flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className={`${estrella.className} max-w-full lg:text-[13rem] text-9xl font-medium text-perfectPink dark:text-perfectPink`}>
+          <h1 className={`font-estrella max-w-full lg:text-[13rem] text-9xl font-medium text-perfectPink dark:text-perfectPink`}>
             Visual Design
           </h1>
         </div>
@@ -209,7 +209,7 @@ export default function Home() {
 
       <section title="works">
         <div id="" title="my work overview" className="flex w-screen flex-col items-start gap-6 s:justify-between py-4 px-16 bg-white dark:bg-black s:items-start">
-          <h1 className={`${estrella.className} max-w-full text-9xl font-semibold text-sunnyYellow dark:text-sunnyYellow`}>
+          <h1 className={`font-estrella max-w-full text-9xl font-semibold text-sunnyYellow dark:text-sunnyYellow`}>
             my Work
           </h1>
 
@@ -245,7 +245,7 @@ export default function Home() {
 
         
         <div title="Photography" className="bg-perfectPink flex flex-col items-center gap-6  text-center  py-16 sm:items-start sm:text-left">
-          <h1 className={`${estrella.className} max-w-full lg:text-[13rem] text-9xl font-medium text-sunnyYellow dark:text-perfectPink px-16`}>
+          <h1 className={`font-estrella max-w-full lg:text-[13rem] text-9xl font-medium text-sunnyYellow dark:text-perfectPink px-16`}>
             Photography
           </h1>
           <ImageCarusell src = {["/Projekte/3D/Konzeptart.webp", "/Projekte/3D/KonzeptMaske.webp", "/Projekte/3D/Maske.webp"]} color = "sunnyYellow"></ImageCarusell>
@@ -255,9 +255,12 @@ export default function Home() {
           </p>
         </div>
 
+        <div title="Branding" className="bg-calmPurple flex flex-col items-center gap-6  text-center  py-16 sm:items-start sm:text-left">
+        </div>
+
         {myProjects.map((project, index) =>
           <div key={index} id={project.id}>
-            <ProjectCard {...project.project} />
+            <ProjectCard variant="visual" {...project.project} />
           </div>
         )}
 

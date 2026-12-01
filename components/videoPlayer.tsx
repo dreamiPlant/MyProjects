@@ -8,9 +8,11 @@ import { useInView, useOnInView } from "react-intersection-observer";
 interface VideoPlayerProps {
   videoSrc: string
   sound?: boolean
+  borderColor: string
+  rounded: string
 }
 
-export default function VideoPlayer({ videoSrc, sound = true }: VideoPlayerProps) {
+export default function VideoPlayer({ videoSrc, sound = true , borderColor, rounded}: VideoPlayerProps) {
 
   const [mute,setMute] = useState(true);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -38,7 +40,7 @@ export default function VideoPlayer({ videoSrc, sound = true }: VideoPlayerProps
         </div>
         }
 
-      <div ref={ref} className="z-0 relative overflow-hidden w-full aspect-video border-3 border-hotBlue bg-background">
+      <div ref={ref} className={`z-0 relative overflow-hidden w-full aspect-video border-3 ${borderColor} ${rounded} bg-background`}>
         {inView && (
         <video width="100%" height="100%" loop muted={mute} autoPlay playsInline preload="metadata" onLoadedData={() => setIsLoaded(true)}>
           <source src={videoSrc} type="video/mp4" />

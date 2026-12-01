@@ -4,8 +4,11 @@ import { estrella } from '@/app/ui/fonts'
 import Image from 'next/image'
 import React, { useState } from "react";
 
-import VideoPlayer from './videoPlayer';
-import DescriptionCard from './descriptionCard';
+import VideoPlayer from '../videoPlayer';
+import DescriptionCard from '../descriptionCard';
+import { projectCardVariants, type ProjectCardVariant } from './projectCard.variants';
+
+//Add variables of type
 
 
 interface ProjectCardProps {
@@ -23,10 +26,12 @@ interface ProjectCardProps {
   }[]
   ,
   imageGallery: string[]
+
+  variant?: ProjectCardVariant;
 }
 
 
-export default function ProjectCard({ title, videoSrc, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery }: ProjectCardProps) {
+export default function ProjectCard({ title, videoSrc, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery, variant ="bluePixel" }: ProjectCardProps) {
 
   const [isExpanded, setIsExpanded] = useState(false);
   const [imageFull, setImageFull] = useState ("");
@@ -35,11 +40,13 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
     setImageFull(imgSrc)
   }
 
+  const { fontWeight, borderColor, textColor, bgColor, titlefont, rounded, paddingX} = projectCardVariants[variant];
+
   return (
     <section title="project section" className="flex flex-col font-sans bg-white dark:bg-black min-h-4xl relative">
       {imageFull && (
         <div className='fixed top-0 w-full h-screen flex align-center z-50 justify-center items-center'>
-        <div onClick={() => setImageFull("")} className='aspect-[7/5] border-3 border-hotBlue relative h-[90%] retro-pointer '>
+        <div onClick={() => setImageFull("")} className={`aspect-[7/5] border-3 relative h-[90%] retro-pointer ${borderColor}`}>
           <Image src={imageFull} alt="" fill className="object-cover"></Image>
         </div>
         </div>
@@ -49,7 +56,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
         <div className={`transition-[width] duration-800 flex ease-in-out ${isExpanded ? `lg:w-md w-full` : `w-full lg:w-4xl`}
           flex flex-col items-start justify-start gap-4 text-center sm:items-start sm:text-left md:@container`}>
           <div className={`z-20 w-full text-right transition-[all] duration-800  ease-in-out  md:@xl:translate-y-8 md:@xl:translate-x-10 translate-y-7 translate-x-6 md:@container`}>
-            <h2 className={`md:text-3xl text-5xl transition-[all] duration-800  ease-in-out  font-pixel font-semibold text-hotBlue dark:text-hotBlue md:@md:text-7xl`}>
+            <h2 className={`md:text-3xl text-5xl transition-[all] duration-800  ease-in-out  ${titlefont} ${fontWeight} ${textColor} dark:${textColor} md:@md:text-7xl`}>
               {title}
             </h2>
           </div>
@@ -58,12 +65,14 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
             <VideoPlayer
               videoSrc={videoSrc}
               sound={sound}
+              borderColor={borderColor}
+              rounded={rounded}
             ></VideoPlayer>
           </div>
 
-          <div className='flex gap-2 flex-wrap retro-cursor'>
+          <div className='flex gap-2 flex-wrap retro-cursor' title='tags'>
             {tags.map((tag, index) => (
-              <p key={index} className="retro-cursor bg-hotBlue flex h-8 items-center justify-center gap-2 px-2 text-white w-fit"
+              <p key={index} className={`retro-cursor ${bgColor} ${rounded} flex h-8 items-center justify-center gap-2 ${paddingX} text-white w-fit`}
                 >
                 {tag}
               </p>
@@ -79,7 +88,6 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
             {projectTitle}
           </h3>
           
-
           {tdlr.map((text, index) => (
             <p key={index} className='md:w-x w-full'
               >
@@ -88,19 +96,17 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
             </p>
           ))}
             
-          
-          
           {infoCards.length === 0 ? imageGallery.length === 0 
             ? null
             : (
-            <button className="retro-pointer border border-hotBlue flex h-8 w-full items-center justify-center gap-2 px-2 text-hotBlue transition-colors hover:text-white hover:bg-hotBlue md:w-fit"
+            <button className={`retro-pointer border ${borderColor} flex h-8 w-full items-center justify-center gap-2 ${rounded} ${paddingX} ${textColor} transition-colors hover:text-white hover:${bgColor} md:w-fit`}
             onClick={() => setIsExpanded(!isExpanded)}
             >
               {isExpanded ? `>> less` : `<< more`}
             </button>
             )
             : (
-            <button className="retro-pointer border border-hotBlue flex h-8 w-full items-center justify-center gap-2 px-2 text-hotBlue transition-colors hover:text-white hover:bg-hotBlue md:w-fit"
+            <button className={`retro-pointer border ${borderColor} flex h-8 w-full items-center justify-center gap-2 ${rounded} ${paddingX} ${textColor} transition-colors hover:text-white hover:${bgColor} md:w-fit`}
             onClick={() => setIsExpanded(!isExpanded)}
             >
               {isExpanded ? `>> less` : `<< more`}
@@ -114,7 +120,9 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
               infoCards={infoCards}
               images={imageGallery}
               onImageClick={handleImageClick}
-
+              borderColor={borderColor}
+              rounded={rounded}
+              bgColor={bgColor}
             ></DescriptionCard>
 
           </div>

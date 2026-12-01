@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { estrella } from '@/app/ui/fonts'
-import ProjectCard from "@/components/projectCard";
+import ProjectCard from "@/components/ProjectCard/projectCard";
 import BackgroundCanvas from "@/components/backgroundCanvas";
 import Banner from "@/components/banner";
 import Footer from "@/components/footer";
