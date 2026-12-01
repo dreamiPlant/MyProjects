@@ -1,26 +1,9 @@
 "use client";
 
-import { CardStyles } from './media';
 import Media from './media';
 
-type InfoCard = {
-  src: string,
-  video: boolean,
-  text: string,
-}
+import { DescriptionCardProps,  DescriptionCardImageProps } from './projectCard.types';
 
-interface DescriptionCardImageProps {
-  imgObj: {
-    src: string,
-    video?: boolean,
-    text: string,
-  }
-  onImageClick: () => void;
-
-  styles: CardStyles;
-
-  reversed?: boolean,
-}
 
 function DescriptionCardImage({ imgObj : {src, video = false, text}, onImageClick, styles, reversed = false}: DescriptionCardImageProps) {
 
@@ -35,15 +18,6 @@ function DescriptionCardImage({ imgObj : {src, video = false, text}, onImageClic
       <p className='w-full lg:w-xl'>{text}</p>
     </div>
   )
-}
-
-
-interface DescriptionCardProps {
-  infoCards: InfoCard[],
-  images: string[]
-  onImageClick: (image: string) => void;
-
-  styles: CardStyles;
 }
 
 export default function DescriptionCard({ infoCards, images, onImageClick, styles}: DescriptionCardProps) {

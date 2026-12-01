@@ -1,34 +1,13 @@
 "use client";
 
-import { estrella } from '@/app/ui/fonts'
 import Image from 'next/image'
 import React, { useState } from "react";
 
 import VideoPlayer from './videoPlayer';
 import DescriptionCard from './descriptionCard';
-import { projectCardVariants, type ProjectCardVariant } from './projectCard.variants';
+import { projectCardVariants } from './projectCard.variants';
 
-//Add variables of type
-
-
-interface ProjectCardProps {
-  title: string,
-  videoSrc: string,
-  sound?: boolean,
-  tags: string[],
-  projectTitle: string,
-  tdlr: string []
-
-  infoCards: {
-    src: string,
-    video: boolean,
-    text: string,
-  }[]
-  ,
-  imageGallery: string[]
-
-  variant?: ProjectCardVariant;
-}
+import { ProjectCardProps } from './projectCard.types';
 
 
 export default function ProjectCard({ title, videoSrc, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery, variant ="bluePixel" }: ProjectCardProps) {
@@ -43,7 +22,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
   const { fontWeight, borderColor, textColor, bgColor, titlefont, rounded, paddingX} = projectCardVariants[variant];
 
   return (
-    <section title="project section" className="flex flex-col font-sans bg-white dark:bg-black min-h-4xl relative">
+    <section title="project section" className="flex flex-col font-sans min-h-4xl relative">
       {imageFull && (
         <div className='fixed top-0 w-full h-screen flex align-center z-50 justify-center items-center'>
         <div onClick={() => setImageFull("")} className={`aspect-[7/5] border-3 relative h-[90%] retro-pointer ${borderColor}`}>
