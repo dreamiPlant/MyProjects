@@ -5,6 +5,7 @@ import BackgroundCanvas from "@/components/backgroundCanvas";
 import Banner from "@/components/banner";
 import Footer from "@/components/footer";
 import Heart from "@/components/heart"
+import ImageCarusell from "@/components/imageCarusell"; 
 
 
 ///Visual Design Page 
@@ -240,6 +241,18 @@ export default function Home() {
           </div>
 
 
+        </div>
+
+        
+        <div title="Photography" className="bg-perfectPink flex flex-col items-center gap-6  text-center  py-16 sm:items-start sm:text-left">
+          <h1 className={`${estrella.className} max-w-full lg:text-[13rem] text-9xl font-medium text-sunnyYellow dark:text-perfectPink px-16`}>
+            Photography
+          </h1>
+          <ImageCarusell src = {["/Projekte/3D/Konzeptart.webp", "/Projekte/3D/KonzeptMaske.webp", "/Projekte/3D/Maske.webp"]} color = "sunnyYellow"></ImageCarusell>
+
+          <p className="md:w-xl self-center text-center w-full">
+            Beim Fotographieren ist mir besonders der einsatz von Farben wichtig und das verzaubern des Alltäglichem
+          </p>
         </div>
 
         {myProjects.map((project, index) =>
