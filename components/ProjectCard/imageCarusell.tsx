@@ -58,7 +58,7 @@ export default function ImageCarusell({ src, color }: imageProps) {
       >
         <div className="absolute top-30 right-[clamp(4px,10vw,200px)] p-8 retro-pointer origin-right lg:scale-none md:scale-50 scale-30">
           <svg xmlns="http://www.w3.org/2000/svg" width="91" height="162" viewBox="0 0 91 162" fill="none">
-            <path d="M10.001 151.5C10.001 151.5 80.7509 99.3942 80.751 80.7504C80.7511 62.1066 10.001 10.001 10.001 10.001" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke={`var(--${color})`} />
+            <path d="M10.001 151.5C10.001 151.5 80.7509 99.3942 80.751 80.7504C80.7511 62.1066 10.001 10.001 10.001 10.001" strokeWidth="20" stroke-linecap="round" stroke-linejoin="round" stroke={`var(--${color})`} />
 
           </svg>
 

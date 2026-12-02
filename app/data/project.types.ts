@@ -5,7 +5,7 @@ export type Project = {
     project: {
         title: string;
         videoSrc: string;
-        sound?: false
+        sound?: boolean;
         tags: string[];
         projectTitle: string;
         tdlr: string[];
@@ -16,7 +16,7 @@ export type Project = {
 
 export type VideoProject = Pick<
     Project["project"],
-    "title" | "videoSrc" | "tdlr" 
+    "title" | "videoSrc" | "sound" | "tdlr" 
 >;
 
 

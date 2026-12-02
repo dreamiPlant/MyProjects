@@ -1,24 +1,11 @@
 import Image from "next/image";
 import VideoPlayer from "./videoPlayer";
-
-
-export type CardStyles = {
-  borderColor: string,
-  rounded: string,
-  bgColor: string,
-}
-
-type MediaProps = {
-    src: string;
-    video?: boolean;
-    onClick: () => void;
-    styles: CardStyles;
-    className?: string;
-}
+import { MediaProps } from "./projectCard.types";
 
 export default function Media({ src, video = false, onClick, styles, className="", }: MediaProps){
 
     const {rounded, borderColor, bgColor} = styles;
+
 
     const baseClasses =  `w-full lg:w-md relative border-3 overflow-hidden ${rounded} ${borderColor} ${bgColor} ${className}`;
 
@@ -26,10 +13,9 @@ export default function Media({ src, video = false, onClick, styles, className="
         return (
             <div className={baseClasses}>
                 <VideoPlayer
-                    rounded={rounded}
-                    borderColor={borderColor}
                     videoSrc={src}
                     sound={false}
+                    CardStyle={styles}
                 />
             </div>
         );

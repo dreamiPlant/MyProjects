@@ -44,8 +44,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
             <VideoPlayer
               videoSrc={videoSrc}
               sound={sound}
-              borderColor={borderColor}
-              rounded={rounded}
+              CardStyle={{borderColor, rounded, bgColor}}
             ></VideoPlayer>
           </div>
 

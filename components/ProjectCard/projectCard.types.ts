@@ -1,10 +1,29 @@
 import { ProjectCardVariant } from './projectCard.variants';
-import { CardStyles } from './media';
 
 export type InfoCards = {
     src: string,
     video: boolean,
     text: string,
+}
+
+export type CardStyles = {
+  borderColor: string,
+  rounded: string,
+  bgColor: string,
+}
+
+export type VideoPlayerProps = {
+  videoSrc: string
+  sound?: boolean
+  CardStyle: CardStyles
+}
+
+export type MediaProps = {
+    src: string;
+    video?: boolean;
+    onClick: () => void;
+    styles: CardStyles;
+    className?: string;
 }
 
 

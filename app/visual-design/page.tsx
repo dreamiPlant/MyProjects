@@ -1,8 +1,4 @@
-import Image from "next/image";
-import { estrella } from '@/app/ui/fonts'
 import ProjectCard from "@/components/ProjectCard/projectCard";
-import BackgroundCanvas from "@/components/backgroundCanvas";
-import Banner from "@/components/banner";
 import Footer from "@/components/footer";
 import Heart from "@/components/heart"
 import ImageCarusell from "@/components/ProjectCard/imageCarusell";
@@ -10,8 +6,7 @@ import { blenderProject } from "../data/projets";
 import { creativeCodingProjects } from "../data/projets";
 import { brandingProjects } from "../data/projets";
 
-import Media from "@/components/ProjectCard/media";
-
+import VideoPlayer from "@/components/ProjectCard/videoPlayer";
 ///Visual Design Page 
 
 export default function Home() {
@@ -77,6 +72,17 @@ export default function Home() {
             Animation
           </h1>
 
+          <div className="xl:w-4xl xl:px-0 w-full px-8">
+            <VideoPlayer
+              videoSrc={blenderProject.project.videoSrc}
+              sound={blenderProject.project.sound}
+              CardStyle={{
+                rounded: "rounded-4xl",
+                borderColor: "border-springGreen",
+                bgColor: "bg-springGreen"
+              }}
+            ></VideoPlayer>
+          </div>
 
           <p className="md:w-xl self-center text-center w-full">
             Beim Fotographieren ist mir besonders der einsatz von Farben wichtig und das verzaubern des Alltäglichem

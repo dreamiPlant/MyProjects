@@ -3,18 +3,14 @@
 import Image from 'next/image'
 import React, { useState } from "react";
 import { useInView } from "react-intersection-observer";
+import { VideoPlayerProps } from './projectCard.types';
 
-interface VideoPlayerProps {
-  videoSrc: string
-  sound?: boolean
-  borderColor: string
-  rounded: string
-}
-
-export default function VideoPlayer({ videoSrc, sound = true , borderColor, rounded}: VideoPlayerProps) {
+export default function VideoPlayer({ videoSrc, sound = true , CardStyle}: VideoPlayerProps) {
 
   const [mute,setMute] = useState(true);
   const [isLoaded, setIsLoaded] = useState(false);
+
+  const {rounded, borderColor, bgColor} = CardStyle;
 
 
   const unmute = () => {
@@ -39,7 +35,7 @@ export default function VideoPlayer({ videoSrc, sound = true , borderColor, roun
         </div>
         }
 
-      <div ref={ref} className={`z-0 relative overflow-hidden w-full aspect-video border-3 ${borderColor} ${rounded} bg-background`}>
+      <div ref={ref} className={`z-0 relative overflow-hidden w-full aspect-video border-3 ${borderColor} ${rounded} ${bgColor}`}>
         {inView && (
         <video width="100%" height="100%" loop muted={mute} autoPlay playsInline preload="metadata" onLoadedData={() => setIsLoaded(true)}>
           <source src={videoSrc} type="video/mp4" />

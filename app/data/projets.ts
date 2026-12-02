@@ -1,6 +1,13 @@
 import {Project} from "./project.types"
 import { VideoProject } from "./project.types"
 
+export const animationsProject : VideoProject = {
+    
+        title: "animation Projekt",
+        videoSrc: "/Projekte/Web/DreamingPlants/Videos/DreamingPlantsTrailer.mp4",
+        sound: true,
+        tdlr: ["inhalt"],
+}
 
 
 
