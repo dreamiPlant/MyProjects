@@ -5,7 +5,7 @@ import React, { useState } from "react";
 import { useInView } from "react-intersection-observer";
 import { VideoPlayerProps } from './projectCard.types';
 
-export default function VideoPlayer({ videoSrc, sound = true , CardStyle}: VideoPlayerProps) {
+export default function VideoPlayer({ mediaData, sound = true , CardStyle}: VideoPlayerProps) {
 
   const [mute,setMute] = useState(true);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -38,7 +38,7 @@ export default function VideoPlayer({ videoSrc, sound = true , CardStyle}: Video
       <div ref={ref} className={`z-0 relative overflow-hidden w-full aspect-video border-3 ${borderColor} ${rounded} ${bgColor}`}>
         {inView && (
         <video width="100%" height="100%" loop muted={mute} autoPlay playsInline preload="metadata" onLoadedData={() => setIsLoaded(true)}>
-          <source src={videoSrc} type="video/mp4" />
+          <source src={mediaData.src} type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         )}

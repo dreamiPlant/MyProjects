@@ -1,22 +1,23 @@
 import type { InfoCards } from "@/components/ProjectCard/projectCard.types";
+import type { MediaData } from "@/components/ProjectCard/projectCard.types";
 
 export type Project = {
     id: string;
     project: {
         title: string;
-        videoSrc: string;
+        mediaData: MediaData;
         sound?: boolean;
         tags: string[];
         projectTitle: string;
         tdlr: string[];
-        imageGallery: string[];
+        imageGallery: MediaData[];
         infoCards: InfoCards[];
     };
 };
 
 export type VideoProject = Pick<
     Project["project"],
-    "title" | "videoSrc" | "sound" | "tdlr" 
+    "title" | "mediaData" | "sound" | "tdlr" 
 >;
 
 

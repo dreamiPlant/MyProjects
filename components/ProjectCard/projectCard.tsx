@@ -10,7 +10,7 @@ import { projectCardVariants } from './projectCard.variants';
 import { ProjectCardProps } from './projectCard.types';
 
 
-export default function ProjectCard({ title, videoSrc, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery, variant ="bluePixel" }: ProjectCardProps) {
+export default function ProjectCard({ title, mediaData, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery, variant ="bluePixel" }: ProjectCardProps) {
 
   const [isExpanded, setIsExpanded] = useState(false);
   const [imageFull, setImageFull] = useState ("");
@@ -42,7 +42,7 @@ export default function ProjectCard({ title, videoSrc, sound = true, tags, proje
 
           <div className="w-full">
             <VideoPlayer
-              videoSrc={videoSrc}
+              mediaData={mediaData}
               sound={sound}
               CardStyle={{borderColor, rounded, bgColor}}
             ></VideoPlayer>

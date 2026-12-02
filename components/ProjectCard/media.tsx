@@ -2,7 +2,7 @@ import Image from "next/image";
 import VideoPlayer from "./videoPlayer";
 import { MediaProps } from "./projectCard.types";
 
-export default function Media({ src, video = false, onClick, styles, className="", }: MediaProps){
+export default function Media({ mediaData, video = false, onClick, styles, className="", }: MediaProps){
 
     const {rounded, borderColor, bgColor} = styles;
 
@@ -13,7 +13,7 @@ export default function Media({ src, video = false, onClick, styles, className="
         return (
             <div className={baseClasses}>
                 <VideoPlayer
-                    videoSrc={src}
+                    mediaData={mediaData}
                     sound={false}
                     CardStyle={styles}
                 />
@@ -30,8 +30,8 @@ export default function Media({ src, video = false, onClick, styles, className="
             `}
         >
             <Image
-                src={src}
-                alt=""
+                src={mediaData.src}
+                alt={mediaData.alt ?? ""}
                 fill
                 className="object-cover"
             />

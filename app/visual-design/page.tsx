@@ -5,6 +5,7 @@ import ImageCarusell from "@/components/ProjectCard/imageCarusell";
 import { blenderProject } from "../data/projets";
 import { creativeCodingProjects } from "../data/projets";
 import { brandingProjects } from "../data/projets";
+import { photographs } from "../data/projets";
 
 import VideoPlayer from "@/components/ProjectCard/videoPlayer";
 ///Visual Design Page 
@@ -74,7 +75,7 @@ export default function Home() {
 
           <div className="xl:w-4xl xl:px-0 w-full px-8">
             <VideoPlayer
-              videoSrc={blenderProject.project.videoSrc}
+              mediaData={blenderProject.project.mediaData}
               sound={blenderProject.project.sound}
               CardStyle={{
                 rounded: "rounded-4xl",
@@ -105,7 +106,7 @@ export default function Home() {
           <h1 className={`font-estrella max-w-full lg:text-[13rem] text-9xl  font-medium  text-sunnyYellow px-16`}>
             Photography
           </h1>
-          <ImageCarusell src = {["/Projekte/3D/Konzeptart.webp", "/Projekte/3D/KonzeptMaske.webp", "/Projekte/3D/Maske.webp"]} color = "sunnyYellow"></ImageCarusell>
+          <ImageCarusell imageData = {photographs} borderColor = "sunnyYellow"></ImageCarusell>
 
           <p className="md:w-xl self-center text-center w-full">
             Beim Fotographieren ist mir besonders der einsatz von Farben wichtig und das verzaubern des Alltäglichem

@@ -1,7 +1,7 @@
 import { ProjectCardVariant } from './projectCard.variants';
 
 export type InfoCards = {
-    src: string,
+    mediaData: MediaData,
     video: boolean,
     text: string,
 }
@@ -13,29 +13,33 @@ export type CardStyles = {
 }
 
 export type VideoPlayerProps = {
-  videoSrc: string
+  mediaData: MediaData;
   sound?: boolean
   CardStyle: CardStyles
 }
 
 export type MediaProps = {
-    src: string;
+    mediaData: MediaData;
     video?: boolean;
     onClick: () => void;
     styles: CardStyles;
     className?: string;
 }
 
+export type MediaData = {
+  src: string,
+  alt?: string,
+}
 
 export type ProjectCardProps = {
   title: string,
-  videoSrc: string,
+  mediaData: MediaData,
   sound?: boolean,
   tags: string[],
   projectTitle: string,
   tdlr: string []
   ,
-  imageGallery: string[]
+  imageGallery: MediaData[]
 
   infoCards: InfoCards[],
 
@@ -45,7 +49,7 @@ export type ProjectCardProps = {
 
 export type DescriptionCardImageProps = {
   imgObj: {
-    src: string,
+    mediaData: MediaData,
     video?: boolean,
     text: string,
   }
@@ -58,8 +62,10 @@ export type DescriptionCardImageProps = {
 
 export type DescriptionCardProps = {
   infoCards: InfoCards[],
-  images: string[]
+  images?: MediaData[]
   onImageClick: (image: string) => void;
 
   styles: CardStyles;
 }
+
+
