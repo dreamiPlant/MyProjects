@@ -42,21 +42,21 @@ export default function Home() {
               href="#Photography">
               Photography
             </a>
-            <a className="retro-pointer border rounded-lg border-calmPurple flex h-8 w-full items-center justify-center gap-2 px-2 text-calmPurple transition-colors hover:text-white hover:bg-calmPurple md:w-fit"
+            {/* <a className="retro-pointer border rounded-lg border-calmPurple flex h-8 w-full items-center justify-center gap-2 px-2 text-calmPurple transition-colors hover:text-white hover:bg-calmPurple md:w-fit"
               href="#Animation">
               Animation
-            </a>
+            </a> */}
 
-            <a className="retro-pointer border rounded-lg border-perfectPink flex h-8 w-full items-center justify-center gap-2 px-2 text-perfectPink transition-colors hover:text-white hover:bg-perfectPink md:w-fit"
-              href="#App">
+            <a className="retro-pointer border rounded-lg border-calmPurple flex h-8 w-full items-center justify-center gap-2 px-2 text-calmPurple transition-colors hover:text-white hover:bg-calmPurple md:w-fit"
+              href="#CreativeCoding">
               Creative Coding
             </a>
-            <a className="retro-pointer border rounded-lg border-calmPurple flex h-8 w-full items-center justify-center gap-2 px-2 text-calmPurple transition-colors hover:text-white hover:bg-calmPurple md:w-fit"
+            {/* <a className="retro-pointer border rounded-lg border-calmPurple flex h-8 w-full items-center justify-center gap-2 px-2 text-calmPurple transition-colors hover:text-white hover:bg-calmPurple md:w-fit"
               href="#App">
               Analog Crafts
-            </a>
+            </a> */}
             <a className="retro-pointer border rounded-lg border-perfectPink flex h-8 w-full items-center justify-center gap-2 px-2 text-perfectPink transition-colors hover:text-white hover:bg-perfectPink md:w-fit"
-              href="#App">
+              href="#blender">
               3D
             </a>
           </div>
@@ -103,7 +103,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div title="3D" className="bg-calmPurple" id="blenderProject.id">
+        <div title="3D" className="bg-calmPurple" id="blender">
           <ProjectCard variant="visual" {...blenderProject.project} />
         </div>
 

@@ -1,11 +1,6 @@
 # Portfolio Page
 
-<<<<<<< HEAD
 This is a Page designed to showcase my works as a designer and developer. 
-=======
-This is a Page desgned to showcase my works as a designer and developer. 
->>>>>>> 09b26cfbae77f5f52b3625f0806a31697ed5df06
-
 ## Tech 
 
 Next.js — React framework
