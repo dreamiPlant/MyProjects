@@ -1,10 +1,12 @@
 import Image from "next/image";
 import { estrella } from '@/app/ui/fonts'
 import ProjectCard from "@/components/ProjectCard/projectCard";
+import Link from "next/link";
 import BackgroundCanvas from "@/components/backgroundCanvas";
 import Banner from "@/components/banner";
 import Footer from "@/components/footer";
-import { codingProjects } from "./data/projets";
+import { codingProjects } from "./data/projects";
+import Heart from "@/components/heart";
 
 export default function Home() {
 
@@ -12,6 +14,11 @@ export default function Home() {
 
   return (
     <main className="relative flex flex-col justify-center font-sans bg-white dark:bg-black xl:px-20">
+     
+     <Link href="/visual-design" className={`z-50 absolute top-4 right-4 top-2 retro-pointer border flex h-8 w-full border-perfectPink items-center justify-center gap-2 px-4 text-perfectPink rounded-2xl transition-colors hover:text-white hover:bg-perfectPink md:w-fit`}>
+               {`Visual Design ->`}
+    </Link>
+     
       <div className="relative z-10 flex w-full min-h-screen flex-col items-center lg:justify-center gap-6 py-32 px-16">
         <div className=" flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
           <h1 className={`${estrella.className} max-w-full lg:text-[13rem] text-9xl font-semibold text-hotBlue dark:text-hotBlue`}>
@@ -67,16 +74,19 @@ export default function Home() {
         </div>
 
 
-        {/* Creative Coding */}
-
         {codingProjects.map((project, index) =>
           <div key={index} id={project.id}>
             <ProjectCard {...project.project} />
           </div>
         )}
 
+        <div className="flex h-md py-16 flex flex-col gap-8 w-full min-h-screen flex-col items-center lg:justify-center gap-6 py-32 px-16">
 
-
+          <Heart></Heart>
+          <Link href="/visual-design" className={`z-50 retro-pointer border flex h-8 w-full border-perfectPink items-center justify-center gap-2 px-4 text-perfectPink rounded-2xl transition-colors hover:text-white hover:bg-perfectPink md:w-fit`}>
+               {`Visual Design ->`}
+    </Link>
+        </div>
       </section>
 
       {/* <div className="absolute z-0 top-0">

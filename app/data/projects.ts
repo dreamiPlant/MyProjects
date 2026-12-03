@@ -93,7 +93,8 @@ export const creativeCodingProject : Project = {
           mediaData: { src: "/Projekte/Coding/Salamander/SBody.mp4"},
           video: true,
           text: "Leg movement is generated using an inverse kinematics approach based on the FABRIK algorithm, allowing the limbs to dynamically adjust to the body motion."
-        }]
+        }],
+        projectLink: "/salamander"
       }
 }
 

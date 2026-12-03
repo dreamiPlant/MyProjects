@@ -2,10 +2,12 @@ import ProjectCard from "@/components/ProjectCard/projectCard";
 import Footer from "@/components/footer";
 import Heart from "@/components/heart"
 import ImageCarusell from "@/components/ProjectCard/imageCarusell";
-import { blenderProject } from "../data/projets";
-import { creativeCodingProjects } from "../data/projets";
-import { brandingProjects } from "../data/projets";
-import { photographs } from "../data/projets";
+import Link from "next/link";
+
+import { blenderProject } from "../data/projects";
+import { creativeCodingProjects } from "../data/projects";
+import { brandingProjects } from "../data/projects";
+import { photographs } from "../data/projects";
 
 import VideoPlayer from "@/components/ProjectCard/videoPlayer";
 ///Visual Design Page 
@@ -14,6 +16,14 @@ export default function Home() {
 
   return (
     <main className="relative flex flex-col justify-center font-sans bg-white dark:bg-black">
+
+      
+            <Link href="/" className={`z-50 absolute top-4 left-4 top-2 retro-pointer border flex h-8 w-full border-hotBlue items-center justify-center gap-2 px-2 text-hotBlue transition-colors hover:text-white hover:bg-hotBlue md:w-fit`}>
+              {`<- Development`}
+            </Link>
+            
+
+            
       <div className="relative z-10 flex w-full min-h-screen flex-col items-center lg:justify-center gap-6 py-32 px-16">
         <Heart></Heart>
         <div className=" flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
