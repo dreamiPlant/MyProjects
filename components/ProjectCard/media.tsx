@@ -7,7 +7,7 @@ export default function Media({ mediaData, video = false, onClick, styles, class
     const {rounded, borderColor, bgColor} = styles;
 
 
-    const baseClasses =  `w-full lg:w-md relative border-3 overflow-hidden ${rounded} ${borderColor} ${bgColor} ${className}`;
+    const baseClasses =  `w-full md:w-md h-[clamp(200px, 50vw, 320px)] shrink-0 relative border-3 overflow-hidden ${rounded} ${borderColor} ${bgColor} ${className}`;
 
     if (video) {
         return (
