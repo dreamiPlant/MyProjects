@@ -16,6 +16,16 @@ export const projectCardVariants = {
         titlefont: "font-estrella",
         rounded: "rounded-2xl",
         paddingX: "px-4",
+    },
+
+    yellow: {
+        fontWeight: "font-normal",
+        textColor: "text-perfectPink",
+        borderColor: "border-perfectPink",
+        bgColor: "bg-perfectPink",
+        titlefont: "font-estrella",
+        rounded: "rounded-2xl",
+        paddingX: "px-4",
     }
 } as const;
 
