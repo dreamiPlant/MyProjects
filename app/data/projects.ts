@@ -16,7 +16,7 @@ export const photographs = getImages("Projekte/Photography", altTexts);
 export const vueProject : Project = {
     id: "WebDevelopment", project: {
         title: "Find-Your-University",
-        mediaData: {src: "Projekte/Web/FYU/FYU.mp4"},
+        mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/FYU/FYU_Klein.mp4"},
         tags: ["Web Development", "Frontend Development", "Vue.js", "Node.js", "Responsive UI", "Component based development", "REST API Integration", "Motion Design"],
         projectTitle: "University Search Web Application",
         tdlr: ["Working in a small team, I was primarily responsible for frontend architecture and API integration. The application consumes and processes external API data to enable dynamic filtering and exploration of study programs.",
@@ -46,7 +46,7 @@ export const astroProject : Project = {
     id: "App", project:
       {
         title: "Web2 Music Application",
-        mediaData: {src: "/Projekte/Web/Cloud/CloudProgramming.mp4"},
+        mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/astro/CloudProgramming.mp4"},
         tags: ["Web Development", "TailwindCSS", "Solid.js", "Astro", "SQLite", "Fluid design", "Component based development", "Data architecture"],
 
         projectTitle: "Full-Stack Web Application with Hybrid Rendering",
@@ -102,7 +102,7 @@ export const lofiRoomProject : Project = {
     id: "", project:
       {
         title: "Interactive Lofi Apartment",
-        mediaData: {src: "/Projekte/Web/DreamingPlants/Videos/DreamingPlantsTrailer.mp4"},
+        mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/Dreaming_Plants/DPTrailer_Klein.mp4"},
         tags: ["Web Design", "JavaScript", "CreateJS", "SunCalc", "Adobe Animate", "HTML5 Canvas", "Motion Design"],
         projectTitle: "Interactive Web Experience with Dynamic Animations",
         tdlr: ["Dreaming Plants is an interactive web experience designed as a relaxing second-screen environment for studying or unwinding. The application presents a hand-drawn apartment scene where animated elements create a calm, living atmosphere and allow for small user interactions.",
@@ -114,17 +114,17 @@ export const lofiRoomProject : Project = {
           { src: "/Projekte/Web/DreamingPlants/Videos/Day.jpg", alt:" the illustrated room at sunrise"}
         ],
         infoCards: [{
-          mediaData: { src: "/Projekte/Web/DreamingPlants/Videos/PageAnimation.mp4"},
+          mediaData: { src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/Dreaming_Plants/PageAnimation.mp4"},
           video: true,
           text: "This project explores how web technologies can be used to create interactive, game-like browser experiences that blend animation, environmental simulation, and user interaction"
 
         }, {
-          mediaData: { src: "/Projekte/Web/DreamingPlants/Videos/Sunset-Sunrise.mp4"},
+          mediaData: { src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/Dreaming_Plants/Sunset-Sunrise.mp4"},
           video: true,
           text: "A key feature of the project is a dynamic lighting system based on the user's real-world time of day. Using the SunCalc library together with browser geolocation, the application calculates solar positions and adjusts the scene lighting accordingly. Five different lighting states simulate the transition from midnight to midday, including sunrise and sunset phases, creating an immersive ambient effect."
         },
         {
-          mediaData: { src: "/Projekte/Web/DreamingPlants/Videos/PlattenSpieler.mp4"},
+          mediaData: { src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/Dreaming_Plants/PlattenSpieler.mp4"},
           video: true,
           text: "All animations were created in Adobe Animate and exported as HTML5 canvas objects. JavaScript and CreateJS were used to control animation timing, trigger mouse events, and manage dynamic scene behaviour."
         }
@@ -137,7 +137,7 @@ export const flutterProject : Project = {
     id: "", project:
       {
         title: "Flutter Art Archive",
-        mediaData: {src: "/Projekte/App/Flutter_ArtProject_Trailer.mp4"},
+        mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/App/FlutterProjektTrailer.mp4"},
         sound: false,
         tags: ["App Development", "Flutter", "Firebase", "Cross Plattform Application", "Material Design"],
 
@@ -147,13 +147,13 @@ export const flutterProject : Project = {
           "The application implements full CRUD functionality for artwork records using Firebase, enabling a simple but functional archive system."],
         imageGallery: [],
         infoCards: [{
-          mediaData: { src: "/Projekte/App/Screen1.jpg"},
+          mediaData: { src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/App/Screen1.jpg"},
           video: false,
           text: "The main technical challenge of the project was understanding Flutter’s widget hierarchy and establishing efficient communication between parent and child widgets while maintaining a modular UI structure."
 
 
         }, {
-          mediaData: {src: "/Projekte/App/Screen2.jpg"},
+          mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/App/Screen2.jpg"},
           video: false,
           text: "Developed in a two-person team. I was primarily responsible for UI architecture, widget implementation, and backend integration, while also contributing to the data structure design. The Firebase backend setup was implemented by my teammate."
 
@@ -166,7 +166,7 @@ export const anywayProject : Project = {
     id: "UX/UI", project:
       {
         title: "Website Redesign",
-        mediaData: {src: "/Projekte/Web/Anyway/Trailer_Anyway.mp4"},
+        mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/anyway/anywayTrailer_Klein.mp4"},
         tags: ["Web Design", "UI Design", "Figma", "WordPress", "php", "Bricks", "Responsive Design", "Information Architecture", "Motion Design"],
         projectTitle: "NGO Website Design and Development",
 
@@ -191,7 +191,7 @@ export const anywayProject : Project = {
             video: false,
             text: "An atomic design system helped create a fluid and consistent design that could be seamlessly translated into code."
           },{
-            mediaData: {src: "/Projekte/Web/Anyway/Startpage.mov"},
+            mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/anyway/Startpage.mov"},
             video: true,
             text: "The homepage"
           },
@@ -200,7 +200,7 @@ export const anywayProject : Project = {
             video: false,
             text: "The youth center's activities each have their own dedicated pages, featuring a responsive color-coding system that highlights different events, activities, and key participant groups."
           },{
-            mediaData: {src: "/Projekte/Web/Anyway/Spaces.mov"},
+            mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/anyway/Spaces.mov"},
             video: true,
             text: "AnySpaces can be accessed through both the navigation bar and the homepage."
           },
@@ -210,7 +210,7 @@ export const anywayProject : Project = {
             text: "A calendar was implemented to provide a quick and clear overview of all activities offered by anyway e.V."
           },
           {
-            mediaData: {src: "/Projekte/Web/Anyway/Kalender.mov"},
+            mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/Web/anyway/Kalender.mov"},
             video: true,
             text: "Additional interface elements such as countdowns were introduced to highlight upcoming events and help users plan participation."
           },
@@ -231,7 +231,7 @@ export const oceanGuardProject : Project =
       project:
       {
         title: "Cross Media Campaign",
-        mediaData: {src: "/Projekte/UX/OC/OC_Trailer.mp4"},
+        mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/UX/OC_Trailer_Klein.mp4"},
         tags: ["UX Research", "Design Thinking Process", "Expert Interviews", "Prototyping", "User Analysis", "Cross Media", "Targeted Marketing", "Motion Design"],
         projectTitle: "Ocean Guard - Cross Media Campaign with focus on illustration, user experience research and prototyping",
 
@@ -281,15 +281,15 @@ export const blenderProject : Project =
         id: "3D",
         project: {
             title: "3D Modelling",
-            mediaData: {src: "/Projekte/3D/Kyra_Trailer.mp4"},
+            mediaData: {src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/3D/KyaraTrailer_Klein.mp4"},
             tags: ["3D Design", "Blender", "After Effects", "Motion Design"],
 
             projectTitle: "KYARA is a Blender 3D model based on dystopian concept design",
             tdlr: ["This is an exploration of Blender as a 3D modelling platform. The Model was created based on a unique concept art for this project. Blender was used to sculpt the model, creating a minimal topography. Adobe Substance painter was used to color the model. Different Scenes were created in Blender with unique camera movement, lighting, and background sets. Finally, a cinematic trailer was created with After Effects.",
             ], imageGallery: [
-              { src:"/Projekte/3D/Konzeptart.webp", alt: "Conceptart with the figure drawn in a grey mega city"},
-              { src: "/Projekte/3D/KonzeptMaske.webp", alt: "Conceptart of the face and semi opague helmet of the figure"},
-              { src: "/Projekte/3D/Maske.webp", alt:"untextured rendering of the helmet model"}],
+              { src:"https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/3D/Konzeptart.webp", alt: "Conceptart with the figure drawn in a grey mega city"},
+              { src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/3D/KonzeptMaske.webp", alt: "Conceptart of the face and semi opague helmet of the figure"},
+              { src: "https://vez85rxkpaxs5rjm.public.blob.vercel-storage.com/Projekte/3D/Maske.webp", alt:"untextured rendering of the helmet model"}],
             infoCards: []
         }
     }
