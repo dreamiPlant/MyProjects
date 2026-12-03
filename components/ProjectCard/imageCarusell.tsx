@@ -15,10 +15,6 @@ export default function ImageCarusell({ imageData, borderColor }: imageProps) {
 
   return (
 
-    console.log("Number of images:", imageData.length),
-    console.log("All images:", imageData),
-    console.log("Active index:", activeIndex),
-
     <div className='relative w-full h-dvh overflow-hidden'>
       {[-2, -1, 0, 1, 2].map(offset => {
         const index = (activeIndex + offset + imageData.length) % imageData.length;
