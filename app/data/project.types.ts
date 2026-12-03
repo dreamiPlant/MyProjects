@@ -1,5 +1,6 @@
 import type { InfoCards } from "@/components/ProjectCard/projectCard.types";
 import type { MediaData } from "@/components/ProjectCard/projectCard.types";
+import { Url } from "next/dist/shared/lib/router/router";
 
 export type Project = {
     id: string;
@@ -12,6 +13,7 @@ export type Project = {
         tdlr: string[];
         imageGallery: MediaData[];
         infoCards: InfoCards[];
+        projectLink? : string;
     };
 };
 

@@ -11,7 +11,7 @@ import VideoPlayer from "@/components/ProjectCard/videoPlayer";
 ///Visual Design Page 
 
 export default function Home() {
-   
+
   return (
     <main className="relative flex flex-col justify-center font-sans bg-white dark:bg-black">
       <div className="relative z-10 flex w-full min-h-screen flex-col items-center lg:justify-center gap-6 py-32 px-16">
@@ -36,7 +36,7 @@ export default function Home() {
               href="#Animation">
               Animation
             </a>
-            
+
             <a className="retro-pointer border rounded-lg border-perfectPink flex h-8 w-full items-center justify-center gap-2 px-2 text-perfectPink transition-colors hover:text-white hover:bg-perfectPink md:w-fit"
               href="#App">
               Creative Coding
@@ -56,19 +56,50 @@ export default function Home() {
       </div>
 
       <section title="works">
-        
+
         <div title="Branding" className="bg-calmPurple" id="Branding">
           <h1 className={`font-estrella max-w-full lg:text-[13rem]  text-9xl font-medium pt-4 text-springGreen px-16`}>
             Branding
           </h1>
-            {brandingProjects.map((project, index) =>
+          {brandingProjects.map((project, index) =>
             <div key={index} >
               <ProjectCard variant="visual" {...project.project} />
             </div>
           )}
         </div>
 
-        <div id="Animation" className="bg-perfectPink flex flex-col items-center gap-6  py-16 sm:items-center sm:text-center">
+
+
+
+
+
+        <div title="Coding" className="">
+          {creativeCodingProjects.map((project, index) =>
+            <div key={index} id={project.id}>
+              <ProjectCard variant="bluePixel" {...project.project} />
+            </div>
+          )}
+        </div>
+
+
+        <div id="Photography" className="bg-perfectPink flex flex-col items-center gap-6  py-16 sm:items-center sm:text-center">
+          <h1 className={`font-estrella max-w-full lg:text-[13rem] text-9xl  font-medium  text-sunnyYellow px-16`}>
+            Photography
+          </h1>
+          <ImageCarusell imageData={photographs} borderColor="sunnyYellow"></ImageCarusell>
+
+          <p className="md:w-xl self-center text-center w-full">
+            Beim Fotographieren ist mir besonders der einsatz von Farben wichtig und das verzaubern des Alltäglichem
+          </p>
+        </div>
+
+        <div title="3D" className="bg-calmPurple" id="blenderProject.id">
+          <ProjectCard variant="visual" {...blenderProject.project} />
+        </div>
+
+
+
+       {/*  <div id="Animation" className="bg-perfectPink flex flex-col items-center gap-6  py-16 sm:items-center sm:text-center">
           <h1 className={`font-estrella max-w-full lg:text-[13rem] text-9xl  font-medium  text-sunnyYellow px-16`}>
             Animation
           </h1>
@@ -88,43 +119,13 @@ export default function Home() {
           <p className="md:w-xl self-center text-center w-full">
             Beim Fotographieren ist mir besonders der einsatz von Farben wichtig und das verzaubern des Alltäglichem
           </p>
-        </div>
-
-
-        
-
-        <div title="Coding" className="">
-            {creativeCodingProjects.map((project, index) =>
-            <div key={index} id={project.id}>
-              <ProjectCard variant="bluePixel" {...project.project} />
-            </div>
-          )}
-        </div>
-
-
-        <div id="Photography" className="bg-perfectPink flex flex-col items-center gap-6  py-16 sm:items-center sm:text-center">
-          <h1 className={`font-estrella max-w-full lg:text-[13rem] text-9xl  font-medium  text-sunnyYellow px-16`}>
-            Photography
-          </h1>
-          <ImageCarusell imageData = {photographs} borderColor = "sunnyYellow"></ImageCarusell>
-
-          <p className="md:w-xl self-center text-center w-full">
-            Beim Fotographieren ist mir besonders der einsatz von Farben wichtig und das verzaubern des Alltäglichem
-          </p>
-        </div>
-
-        <div title="3D" className="bg-calmPurple" id="blenderProject.id">
-            <ProjectCard variant="visual" {...blenderProject.project} />
-        </div>
-
-        
-
+        </div> */}
 
 
       </section>
 
       <Footer></Footer>
     </main>
-    
+
   );
 }

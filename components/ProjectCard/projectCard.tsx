@@ -10,7 +10,7 @@ import { projectCardVariants } from './projectCard.variants';
 import { ProjectCardProps } from './projectCard.types';
 
 
-export default function ProjectCard({ title, mediaData, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery, variant ="bluePixel" }: ProjectCardProps) {
+export default function ProjectCard({ title, mediaData, sound = true, tags, projectTitle, tdlr, infoCards, imageGallery, variant ="bluePixel", projectLink }: ProjectCardProps) {
 
   const [isExpanded, setIsExpanded] = useState(false);
   const [imageFull, setImageFull] = useState ("");
@@ -102,6 +102,16 @@ export default function ProjectCard({ title, mediaData, sound = true, tags, proj
             ></DescriptionCard>
 
           </div>
+
+          {projectLink &&
+
+          <button className={`retro-pointer border ${borderColor} flex h-8 w-full items-center justify-center gap-2 ${rounded} ${paddingX} ${textColor} transition-colors hover:text-white hover:${bgColor} md:w-fit`}
+            onClick={() => window.open(projectLink, "_blank", "noopener,noreferrer")} >
+            Project Website
+            </button>
+        
+          }
+          
 
 
         </div>

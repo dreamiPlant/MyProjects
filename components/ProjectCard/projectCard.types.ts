@@ -1,4 +1,6 @@
+import { Url } from 'next/dist/shared/lib/router/router';
 import { ProjectCardVariant } from './projectCard.variants';
+import { Project } from '@/app/data/project.types';
 
 export type InfoCards = {
     mediaData: MediaData,
@@ -37,9 +39,9 @@ export type ProjectCardProps = {
   sound?: boolean,
   tags: string[],
   projectTitle: string,
-  tdlr: string []
-  ,
+  tdlr: string [],
   imageGallery: MediaData[]
+  projectLink? : string;
 
   infoCards: InfoCards[],
 

@@ -11,11 +11,6 @@ export const animationsProject : VideoProject = {
         tdlr: ["inhalt"],
 }
 
-/*export const photographs = ["Projekte/Photography/DSCF0165.JPG","Projekte/Photography/DSCF0216.JPG","Projekte/Photography/DSCF0238.JPG","Projekte/Photography/DSCF0326.JPG", "Projekte/Photography/DSCF0547.JPG", "Projekte/Photography/DSCF0555.JPG" ]
-*/
-
-
-
 export const photographs = getImages("Projekte/Photography", altTexts);
 
 export const vueProject : Project = {
@@ -132,7 +127,8 @@ export const lofiRoomProject : Project = {
           video: true,
           text: "All animations were created in Adobe Animate and exported as HTML5 canvas objects. JavaScript and CreateJS were used to control animation timing, trigger mouse events, and manage dynamic scene behaviour."
         }
-        ]
+        ],
+        projectLink: "https://dreamingplants.com/"
       }
 }
 
@@ -223,10 +219,10 @@ export const anywayProject : Project = {
             video: false,
             text: "The website was implemented using WordPress with the Bricks builder to allow the organization to manage and update content independently within a familiar CMS environment."
           }
-        ]
+        ],
+        projectLink: "https://baukasten.alexander-k-design.com"
       }
 }
-
 
 export const oceanGuardProject : Project =    
 {
@@ -279,7 +275,6 @@ export const oceanGuardProject : Project =
       }
     }
 
-
 export const blenderProject : Project = 
     {
         id: "3D",
@@ -297,7 +292,6 @@ export const blenderProject : Project =
             infoCards: []
         }
     }
-
 
 export const codingProjects : Project[] = [
     vueProject,
